@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lời Mời Đám Cưới</title>
+    <style>
+        /* Reset CSS cơ bản */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: url('https://images.pexels.com/photos/322207/pexels-photo-322207.jpeg') center/cover no-repeat;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        header::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.4);
+        }
+        header h1 {
+            font-size: 3rem;
+            z-index: 1;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .love-story {
+            margin-bottom: 30px;
+        }
+        .love-story h2 {
+            margin-bottom: 10px;
+            color: #d44;
+        }
+        .event-details {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+        .event-details p {
+            margin: 10px 0;
+        }
+        .btn-rsvp {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #d44;
+            color: white;
+            border-radius: 4px;
+            text-decoration: none;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #eee;
+            margin-top: 40px;
+        }
+        @media (max-width: 600px){
+            header h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Ngọc & Kim 💍</h1>
+</header>
+
+<section>
+    <div class="love-story">
+        <h2>Câu chuyện của chúng tôi</h2>
+        <p>Chúng tôi đã gặp nhau ở một buổi tiệc và kể từ đó không thể rời xa...</p>
+    </div>
+
+    <div class="event-details">
+        <h2>Thông tin sự kiện</h2>
+        <p><strong>Ngày:</strong> 14/02/2026</p>
+        <p><strong>Thời gian:</strong> 17:00</p>
+        <p><strong>Địa điểm:</strong> Trung tâm Tiệc cưới Hà Nội</p>
+        <p>Rất mong sự hiện diện của bạn để chia vui với chúng tôi!</p>
+
+        <a href="#rsvp" class="btn-rsvp">Xác nhận tham dự</a>
+    </div>
+</section>
+
+<footer>
+    ❤️ Cảm ơn bạn đã ghé thăm ❤️
+</footer>
+
+</body>
+</html>
